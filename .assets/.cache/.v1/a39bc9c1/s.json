@@ -1,1 +1,1 @@
-{"run":"50593923958","url":"https://verification-organic-scope-syracuse.trycloudflare.com","port":"8080","health":"ok-200","restarts":0,"up":954,"ts":1797750910,"status":"running","err":"","next":"","next_ts":0}
+{"run":"50593923958","url":"https://verification-organic-scope-syracuse.trycloudflare.com","port":"8080","health":"ok-200","restarts":0,"up":1257,"ts":1797751213,"status":"running","err":"2026-12-20 07:20:03,688 - root - INFO - [MSH] 5356014482669173|07|28|366 | ERROR | Site Error (retried 20x): NEGOTIATE_FAILED: parse | Proxy: direct","next":"","next_ts":0}
